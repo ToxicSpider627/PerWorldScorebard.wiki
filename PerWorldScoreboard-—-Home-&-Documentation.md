@@ -88,7 +88,7 @@ Check the license included in the repository before redistributing, modifying, o
 
 - Source Code: https://github.com/ToxicSpider627/PerWorldScorebard.git
 - Issue Tracker: https://github.com/ToxicSpider627/PerWorldScorebard/issues/1
-- Wiki: https://github.com/ToxicSpider627/PerWorldScoreboard/wiki
+- Wiki: https://github.com/ToxicSpider627/PerWorldScorebard.wiki.git
 
 ---
 
